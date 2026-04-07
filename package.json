@@ -1,0 +1,16 @@
+{
+  "name": "aditya-tandon-portfolio",
+  "version": "1.0.0",
+  "description": "Professional Academic & Research Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx browser-sync start --server --files \"*.html, *.css, *.js\""
+  },
+  "keywords": [
+    "portfolio",
+    "academic",
+    "research"
+  ],
+  "author": "Aditya Tandon",
+  "license": "ISC"
+}

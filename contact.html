@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Aditya Tandon for collaborations, mentorship, or talks.">
+    <title>Contact | Aditya Tandon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-group label {
+            font-weight: 500;
+            color: var(--primary);
+        }
+    </style>
+</head>
+
+<body class="theme-contact">
+    <nav>
+        <div class="nav-content">
+            <div class="logo">Aditya Tandon</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="media.html">YouTube</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 8rem;">
+        <section id="contact-detail" class="animate">
+            <h2 style="text-align: center;">Contact Information</h2>
+            <div class="card">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                    <div>
+                        <h3><i class="fas fa-envelope" style="color: var(--secondary); margin-right: 0.5rem;"></i> Email Addresses</h3>
+                        <ul style="list-style: none; padding-left: 0; margin-top: 1rem;">
+                            <li style="margin-bottom: 0.8rem;"><strong>Academic:</strong> askaditya@ieee.org</li>
+                            <li style="margin-bottom: 0.8rem;"><strong>Professional:</strong> adityatandon1@acm.org</li>
+                            <li style="margin-bottom: 0.8rem;"><strong>Outlook:</strong> adityat1988@outlook.com</li>
+                            <li><strong>Gmail:</strong> adityat1904@gmail.com</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3><i class="fas fa-map-marker-alt" style="color: var(--secondary); margin-right: 0.5rem;"></i> Mailing Address</h3>
+                        <p style="margin-top: 1rem;">Divyansh Fabio, Crossings Republik,<br>Ghaziabad, UP - 201016</p>
+                        <p style="margin-top: 1rem;"><strong>Phone:</strong> +91-9711840519</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 2rem; text-align: center;">
+                <h3>Connect via Social & Research Media</h3>
+                <div style="margin-top: 2rem; display: flex; justify-content: center; gap: 3rem; font-size: 2.5rem;">
+                    <a href="https://www.youtube.com/c/C4YourselfByAditya" target="_blank" style="color: #ff0000; transition: transform 0.3s;"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.linkedin.com/in/followadityatandon" target="_blank" style="color: var(--primary); transition: transform 0.3s;"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/adityatandon19" target="_blank" style="color: var(--text-white); transition: transform 0.3s;"><i class="fab fa-github"></i></a>
+                    <a href="https://www.facebook.com/share/1FffDvemdz/" target="_blank" style="color: #1877f2; transition: transform 0.3s;"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer
+        style="text-align: center; padding: 2rem; color: var(--text-gray); border-top: 1px solid var(--glass-border);">
+        <p>&copy; <span id="year"></span> Aditya Tandon. All rights reserved.</p>
+        <p style="margin-top: 0.5rem;"><a href="mailto:askaditya@ieee.org" style="color: var(--secondary); font-size: 0.9rem;">How's my website? Feedback</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('portfolio-contact').addEventListener('submit', function (e) {
+            e.preventDefault();
+            // Basic validation and spam protection
+            const honeypot = this.querySelector('input[name="honeypot"]').value;
+            if (honeypot) {
+                console.log('Spam detected');
+                return;
+            }
+            alert('Thank you for your message! This is a demo. Email integration would go here.');
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
